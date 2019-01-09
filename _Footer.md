@@ -1,1 +1,1 @@
-[![DecoChrom Logo](https://decochrom.com/wp-content/uploads/2018/11/logo-e1541597432519.png)](www.decochrom.com)
+[![DecoChrom Logo](https://decochrom.com/wp-content/uploads/2018/11/logo-e1541597432519.png)](http://www.decochrom.com)
