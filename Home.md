@@ -1,1 +1,1 @@
-asdf
+This Wiki will contain guides pertaining to the different parts involved in fabricating electrochromic displays.
