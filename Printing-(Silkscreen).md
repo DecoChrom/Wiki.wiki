@@ -32,7 +32,7 @@ From here on everything has to happen under yellow light and you should have a r
 6. Clean silkscreen from uncured emulsion using water.
 7. Let it dry.
 
-#### 3.1 Guide: Finding Emulsion Exposure Times
+#### 3.1. Guide: Finding Emulsion Exposure Times
 Our recommendation is to first calculate the emulsion exposure times. This step takes out most of the guesswork of finding the right times to burn the stencil onto the silkscreen. The following process explains how to use the vector-exposure-calculator.pdf file (Found in DecoChrom Google Drive folder).
 1. Print vector calculator pdf stencil.
 2. Put under light (Halogen)
