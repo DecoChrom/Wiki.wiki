@@ -11,7 +11,7 @@ To use electrochromic ink with the Pixma IP110 printer the follow these steps:
 5. Print a 3x1cm square of black on normal paper. This should suffice to drain the last bits of black still in the printhead.
 
 #### Pixma Optimal Print Settings
-Media Type: Plain Paper.
+Media Type: Plain Paper..
 Print Quality: Best
 
 Grayscale Printing: Checked
