@@ -22,4 +22,8 @@ To ensure optimal prints when printing on PET-ITO, make sure no element is darke
 This can be done either by individually selecting all paths in Illustrator and setting outline or fill to 65% black. Or the more easier way, set opacity to 65% for the entire layer that the graphics are on.
 
 ### 2. Brother MFC-J480DW
-More to come
+To use electrochromic ink with the MFC-J480DW we recommend buying refillable cartridges (https://bit.ly/2EvHmLN) and using those. Also keep empty cartridges in the printer for Cyan, Magenta and Yellow.  
+Our experience is that even if setting it to print using grayscale it still deposits small amounts of color from those cartridges. So by keeping them empty there won't be pollution in the electrochromic print.
+
+#### 2.1 Brother Optimal Print Settings
+##### 2.1.1 Printer Settings
