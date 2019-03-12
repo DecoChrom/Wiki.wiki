@@ -12,8 +12,11 @@ To use electrochromic ink with the Pixma IP110 printer the follow these steps:
 
 #### Pixma Optimal Print Settings
 Media Type: Plain Paper
+
 Print Quality: Best
+
 Grayscale Printing: Checked
+
 Enable quiet printing in Maintenance tab, Quiet Settings. (This seems to reduce spots in the print)
 
 
