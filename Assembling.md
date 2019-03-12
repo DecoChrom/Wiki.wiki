@@ -1,4 +1,4 @@
-### 1. Step Three: Assembling displays
+### 1. Assembling displays
 1. Cut PETITO into individual sizes.
 2. Cut spacer to size
 3. Apply spacer to one PETITO
