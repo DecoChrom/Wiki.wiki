@@ -19,7 +19,7 @@ Enable quiet printing in Maintenance tab, Quiet Settings. (This seems to reduce 
 
 ##### 1.1.2 Graphical Software Settings (e.g. Illustrator or Photoshop)
 To ensure optimal prints when printing on PET-ITO, make sure no element is darker than 65% black.  
-This can be done either by individually selecting all individual paths in Illustrator and setting outline or fill to 65% black. Or the more easier way, set opacity to 65% for the entire layer that the graphics are on.
+This can be done either by individually selecting all paths in Illustrator and setting outline or fill to 65% black. Or the more easier way, set opacity to 65% for the entire layer that the graphics are on.
 
 ### 2. Brother MFC-J480DW
 More to come
