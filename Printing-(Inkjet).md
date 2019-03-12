@@ -6,7 +6,7 @@ This guide will describe the process of getting a Canon Pixma IP110 or Brother M
 To use electrochromic ink with the Pixma IP110 printer the follow these steps:
 1. Cut open a black cartridge (PGI35) along the ridge at the top.
 2. Clean out the black ink using water. Make sure the two sponges are completely cleaned. Let dry over night.
-3. When dry, put sponges back into cartridge and fill about 9-9.5mL electrochromic ink into the cartridge.
+3. When dry, put sponges back into cartridge and fill about 9-9.5mL electrochromic ink into the cartridge and tape together.
 4. Replace black cartridge in printer with electrochromic ink cartridge.
 5. Print a 3x1cm square of black on normal paper. This should suffice to drain the last bits of black still in the printhead.
 
