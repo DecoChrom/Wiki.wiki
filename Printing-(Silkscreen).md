@@ -2,7 +2,7 @@
 The following guide is based on work performed using the following silkscreen kit (https://bit.ly/2LkXgdj). A box was built to contain a shelf for materials with a lower part where the halogen lamp was mounted at a height of roughly 50cm for emulsion curing and final EC display UV curing. A Canon Pixma iP110 printed stencils onto premium photo paper (https://bit.ly/2s44k5g) with high quality and monochrome settings.
 
 ### Materials:
-The following materials are required to have a full setup developing and printing EC displays. Links are added to the parts AAU has used. This does not necessarily mean those specific products are required, just that a similar type of product is.  
+The following materials are required to have a full setup developing and printing EC displays. Links are added to the parts used to create this guide. This does not necessarily mean those specific products are required, just that a similar type of product is.  
 * Silkscreen press - we used https://bit.ly/2LkXgdj
     * As an alternative the basic 2 kit should be fine - https://bit.ly/2shbQdU (note: get the Basic 2 kit that includes hinges)
 * Inkjet printer - we used https://bit.ly/2GElXOA but most inkjet printers should be fine
