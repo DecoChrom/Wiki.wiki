@@ -10,7 +10,7 @@ To use electrochromic ink with the Pixma IP110 printer the follow these steps:
 4. Replace black cartridge in printer with electrochromic ink cartridge.
 5. Print a 3x1cm square of black on normal paper. This should suffice to drain the last bits of black still in the printhead.
 
-## Pixma Optimal Print Settings
+#### Pixma Optimal Print Settings
 
 ### Brother MFC-J480DW
 More to come
