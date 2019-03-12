@@ -1,7 +1,7 @@
-### Introduction
+### 1. Introduction
 The following guide is based on work performed using the following silkscreen kit (https://bit.ly/2LkXgdj). A box was built to contain a shelf for materials with a lower part where the halogen lamp was mounted at a height of roughly 50cm for emulsion curing and final EC display UV curing. A Canon Pixma iP110 printed stencils onto premium photo paper (https://bit.ly/2s44k5g) with high quality and monochrome settings.
 
-### Materials:
+### 2. Materials:
 The following materials are required to have a full setup developing and printing EC displays. Links are added to the parts used to create this guide. This does not necessarily mean those specific products are required, just that a similar type of product is.  
 * Silkscreen press - we used https://bit.ly/2LkXgdj
     * As an alternative the basic 2 kit should be fine - https://bit.ly/2shbQdU (note: get the Basic 2 kit that includes hinges)
@@ -22,7 +22,7 @@ The following materials are required to have a full setup developing and printin
 * Ruler (preferably metal and with rubber feet)
 * Some form of shower-head/garden-hose and a place to wash out the silkscreen after burning in
 
-### Step One: Burn Stencil Onto Silkscreen
+### 3. Step One: Burn Stencil Onto Silkscreen
 1. Print stencil onto photo paper. (Remember to use high quality printing settings)
 2. Apply one layer of emulsion on each side (this might differ depending on type of emulsion) and always apply first layer on the side that will touch the print
 3. Dry for 3-4 hours (in absolute darkness)
@@ -32,7 +32,7 @@ From here on everything has to happen under yellow light and you should have a r
 6. Clean silkscreen from uncured emulsion using water.
 7. Let it dry.
 
-### Guide: Finding Emulsion Exposure Times
+#### 3.1 Guide: Finding Emulsion Exposure Times
 Our recommendation is to first calculate the emulsion exposure times. This step takes out most of the guesswork of finding the right times to burn the stencil onto the silkscreen. The following process explains how to use the vector-exposure-calculator.pdf file (Found in DecoChrom Google Drive folder).
 1. Print vector calculator pdf stencil.
 2. Put under light (Halogen)
@@ -43,7 +43,7 @@ Our recommendation is to first calculate the emulsion exposure times. This step 
 7. When all 10 sectors are covered, shut off light and wash out silkscreen.
 8. Inspect which sector gives best result and calculate required time. Time = 30s + (20s*amount sectors). We found that in our setup 2m45s to 3m is best, depending on thickness of emulsion layer.
 
-### Step Two: Applying EC ink
+### 4. Step Two: Applying EC ink
 1. Mount silkscreen into press.
     * Make sure silkscreen is parallel to wood plate. The slightest movement in the mesh will result in smudged prints.
 2. Place PETITO on board below silkscreen. Use multimeter to ensure ITO side is up.
@@ -54,7 +54,7 @@ Our recommendation is to first calculate the emulsion exposure times. This step 
      * If one corner lifts before other, prints will be smudged.
 7. Put PETITO with EC ink into oven for 2m-2.5m at 120° (Keep an eye as PETITO will bend if it gets too much time in oven).
 
-### Step Three: Put together displays
+### 5. Step Three: Put together displays
 1. Cut PETITO into individual sizes.
 2. Cut spacer to size
 3. Apply spacer to one PETITO
