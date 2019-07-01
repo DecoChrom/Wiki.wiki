@@ -1,6 +1,6 @@
 This Wiki will contain guides pertaining to the different parts involved in fabricating electrochromic displays.
 
-Most of the Information here is based on this [paper](https://www.hindawi.com/journals/ahci/2019/1340182/)
+Most of the Information here is based on this [paper](https://www.hindawi.com/journals/ahci/2019/1340182/).
 
 
 [Introduction](https://github.com/DecoChrom/Guides/wiki/1.-Introduction)  
