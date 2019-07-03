@@ -5,6 +5,7 @@ Most of the Information here is based on this [paper](https://www.hindawi.com/jo
 
 [Introduction](https://github.com/DecoChrom/Guides/wiki/1.-Introduction)  
 [Designing](https://github.com/DecoChrom/Guides/wiki/2.-Designing)  
-[Printing Prussian Blue (Inkjet)](https://github.com/DecoChrom/Guides/wiki/3.2-Printing-(Inkjet))  
+[Printing Prussian Blue (Inkjet)](https://github.com/DecoChrom/Guides/wiki/3.2-Printing-(Inkjet)) 
+[Printing Ynvisible PEDOT:PSS (Inkjet)](https://github.com/DecoChrom/Wiki/wiki/3.3-Printing-Ynvisible-PEDOT:PSS-(inkjet)) 
 [Printing (Silkscreen)](https://github.com/DecoChrom/Guides/wiki/3.1-Printing-(Silkscreen))  
 [Assembly](https://github.com/DecoChrom/Guides/wiki/4.-Assembly)
